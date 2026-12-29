@@ -62,3 +62,10 @@ def check_email(email) :
 
     return True
 print(check_email(email))
+
+#6. Formatting and Alignment
+
+score = 95.678
+print(f"Student:{name}, Score:{score:.2f}%")
+print (f"{score:.2f}")
+print ("%.2f"% score)
