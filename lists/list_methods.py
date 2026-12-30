@@ -1,6 +1,6 @@
 #A. Adding elements
 
-numbers = [10,43,3,21,25,10,11,10]
+numbers = [10,43,3,21,25,11]
 print(numbers)
 numbers.append(6)
 print(numbers)
@@ -22,3 +22,11 @@ print(numbers)
 
 print(numbers.index(1))
 print(numbers.count(10))
+
+# D. Sorting and reversing
+numbers.sort()
+print(numbers)
+
+numbers.reverse()
+
+print(numbers)
