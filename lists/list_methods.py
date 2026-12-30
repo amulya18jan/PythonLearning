@@ -35,4 +35,6 @@ print(numbers)
 #E. Copying a list
 new_numbers = numbers.copy()
 print(new_numbers)
+enumerate(new_numbers)
+print(new_numbers)
 
