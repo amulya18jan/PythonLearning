@@ -8,6 +8,7 @@ numbers.insert(0,1)
 print(numbers)
 numbers.extend((26,27))
 print(numbers)
+print(numbers[::-1])
 
 #B. Removing elements
 
@@ -30,3 +31,8 @@ print(numbers)
 numbers.reverse()
 
 print(numbers)
+
+#E. Copying a list
+new_numbers = numbers.copy()
+print(new_numbers)
+
